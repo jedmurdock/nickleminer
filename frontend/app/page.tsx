@@ -29,6 +29,12 @@ export default function Home() {
               Scrape shows and process audio
             </p>
           </Link>
+          <Link href="/spain-trip" className="p-6 border rounded-lg hover:border-orange-500 transition-colors bg-gradient-to-br from-blue-50 to-orange-50">
+            <h2 className="text-2xl font-semibold mb-2">🇪🇸 Spain Trip Planner</h2>
+            <p className="text-gray-600 dark:text-gray-400">
+              Plan your Spanish adventure
+            </p>
+          </Link>
         </div>
       </main>
     </div>
